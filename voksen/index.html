@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>QuizSpill Voksen</title>
+<meta name="claude:search" content="Egen landingsside for voksenutgaven av QuizSpill, en reklamefri quizduell for to spillere over 18 år. Siden åpner med en aldersbekreftelse, og viser deretter hva spillet er, kategorier og knapper for å spille. Mørk lilla fargeprofil med gul stoppeklokke.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#121214;--ink:#f1ecf4;--mute:#b9aec0;--p:#7B1FA2;--lp:#CE93D8;--y:#FFCA28;--card:#1c1820;--line:#2e2633}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(36px,5.5vw,54px);font-weight:800}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:800}
+h3{font-size:21px;font-weight:600}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+nav{background:#0d0b0f;padding:12px max(5vw,16px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font:800 22px "Baloo 2",sans-serif}
+.tag{margin-inline-start:auto;font:700 14px Nunito,sans-serif;border:2px solid var(--y);color:var(--y);border-radius:999px;padding:2px 10px}
+nav .wrap{display:flex;align-items:center;gap:10px}
+.hero{background:radial-gradient(120% 90% at 85% 10%,#9c27b0 0%,#4a148c 45%,#1a0d22 100%);}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}
+.hero p{font-size:19px;color:#e9dcef}
+.big{justify-self:center;width:min(300px,80%)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:12px 22px;border-radius:14px;font-weight:700;text-decoration:none;font-size:17px;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.y{background:var(--y);color:#2a1a00}
+.o{border-color:rgba(255,255,255,.5);color:#fff;background:transparent}
+.note{font-size:14px;color:#d6c5dd;margin-top:14px}
+.cats{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.cats span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:20px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.card p{margin:0;color:var(--mute)}
+footer{background:#0d0b0f;color:var(--mute);font-size:15px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.big{width:180px;grid-row:1}}
+/* age gate */
+#gate{position:fixed;inset:0;z-index:10;background:rgba(10,6,12,.96);display:grid;place-items:center;padding:16px}
+#gate .box{background:#1c1820;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,5vw,40px);max-width:460px;text-align:center}
+#gate .btns{justify-content:center}
+body.locked main,body.locked nav,body.locked footer{filter:blur(14px);pointer-events:none;user-select:none}
+body:not(.locked) #gate{display:none}
+</style>
+</head>
+<body class="locked">
+
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt">
+  <div class="box">
+    <svg width="64" height="64" viewBox="0 0 100 100" aria-hidden="true"><rect x="41" y="4" width="18" height="10" rx="4" fill="#CE93D8"/><rect x="46" y="10" width="8" height="10" fill="#CE93D8"/><circle cx="50" cy="58" r="36" fill="#CE93D8"/><circle cx="50" cy="58" r="25" fill="#121214"/><path d="M50 58V33a25 25 0 0 1 21.6 37.5z" fill="#FFCA28"/></svg>
+    <h2 id="gt" style="margin-top:12px">Er du over 18 år?</h2>
+    <p>QuizSpill Voksen har spørsmål om BDSM, kink og seksualitet, og er bare for voksne.</p>
+    <div class="btns">
+      <button class="btn y" id="ja" type="button">Ja, jeg er 18 eller eldre</button>
+      <a class="btn o" id="nei" href="/">Nei, ta meg til familieutgaven</a>
+    </div>
+  </div>
+</div>
+
+<nav><div class="wrap">
+  <div class="brand"><svg width="32" height="32" viewBox="0 0 100 100" aria-hidden="true"><rect x="41" y="4" width="18" height="10" rx="4" fill="#CE93D8"/><rect x="46" y="10" width="8" height="10" fill="#CE93D8"/><circle cx="50" cy="58" r="36" fill="#CE93D8"/><circle cx="50" cy="58" r="25" fill="#121214"/><path d="M50 58V33a25 25 0 0 1 21.6 37.5z" fill="#FFCA28"/></svg>QuizSpill Voksen</div>
+  <span class="tag">18+</span>
+</div></nav>
+
+<main>
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>Quizduell for voksne som vil vite mer</h1>
+    <p>Test hva du kan om BDSM, kink, fetisjer og kultur, mot partneren din eller en venn. Lekent, saklig og med vekt på samtykke og kommunikasjon. To spillere, hver sin telefon, når det passer.</p>
+    <div class="btns">
+      <a class="btn y" href="#">Spill i nettleseren</a>
+      <a class="btn o" href="#">Last ned appen (kommer snart)</a>
+    </div>
+    <p class="note">Gratis og reklamefri. Egne kontoer, atskilt fra familieutgaven.</p>
+  </div>
+  <svg class="big" viewBox="0 0 100 100" aria-hidden="true"><rect x="41" y="4" width="18" height="10" rx="4" fill="#CE93D8"/><rect x="46" y="10" width="8" height="10" fill="#CE93D8"/><circle cx="50" cy="58" r="36" fill="#CE93D8"/><circle cx="50" cy="58" r="25" fill="#1a0d22"/><path d="M50 58V33a25 25 0 0 1 21.6 37.5z" fill="#FFCA28"/></svg>
+</div></header>
+
+<section class="band"><div class="wrap">
+  <h2>Kategorier</h2>
+  <p>Over 30 kategorier, blant annet disse:</p>
+  <div class="cats">
+    <span>Begreper</span><span>Kommunikasjon</span><span>Historie</span><span>Kultur</span><span>Fetisjmote</span><span>Kink i film og bøker</span><span>Klubb og arrangementer</span><span>Myter og begjær</span><span>Digital kink</span><span>Flørt og dating</span>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Slik fungerer det</h2>
+  <div class="grid">
+    <div class="card"><h3>Fem runder</h3><p>Dere bytter på å velge kategori og svarer på de samme tre spørsmålene per runde.</p></div>
+    <div class="card"><h3>Lær underveis</h3><p>Etter hvert svar ser du fasit, en kort forklaring og hva motspilleren svarte.</p></div>
+    <div class="card"><h3>Diskret og privat</h3><p>Egen app, egen database og egne kontoer. Ingenting deles med familieutgaven.</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <span>Utgitt av Vinterset AS</span>
+  <a href="mailto:quizspill@vinterset.no">quizspill@vinterset.no</a>
+  <a href="#">Personvernerklæring</a>
+  <a href="#">Vilkår for bruk</a>
+  <a href="#">Slett konto</a>
+  <a href="/">QuizSpill Familie</a>
+</div></footer>
+
+<script>
+{
+  const K='qs-voksen-18';
+  const open=()=>document.body.classList.remove('locked');
+  try{ if(localStorage.getItem(K)==='ja') open(); }catch(e){}
+  document.getElementById('ja').addEventListener('click',()=>{
+    try{ localStorage.setItem(K,'ja'); }catch(e){}
+    open();
+  });
+}
+</script>
+</body>
+</html>
