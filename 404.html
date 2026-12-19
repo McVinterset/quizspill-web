@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Fant ikke siden – QuizSpill</title>
+<script>
+  // GitHub Pages has no fallback for the game's own pages (for example /spill/forside after a reload).
+  // Send those back to the start of the right game, which opens the right screen after sign-in.
+  (function () {
+    var p = location.pathname;
+    if (p.indexOf("/voksen/spill/") === 0) location.replace("/voksen/spill/");
+    else if (p.indexOf("/spill/") === 0) location.replace("/spill/");
+  })();
+</script>
+<style>body{font-family:system-ui,sans-serif;background:#121214;color:#eee;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center}a{color:#FFCA28}</style>
+</head>
+<body><main><h1>Fant ikke siden</h1><p><a href="/">Til forsiden</a></p></main></body>
+</html>
