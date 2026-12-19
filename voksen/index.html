@@ -50,6 +50,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
 #gate .btns{justify-content:center}
 body.locked main,body.locked nav,body.locked footer{filter:blur(14px);pointer-events:none;user-select:none}
 body:not(.locked) #gate{display:none}
+.beta{background:#FFCA28;color:#1d1a00;text-align:center;font:700 15px/1.4 Nunito,system-ui,sans-serif;padding:10px 16px}
+.beta span{font-weight:600}
 </style>
 </head>
 <body class="locked">
@@ -66,6 +68,7 @@ body:not(.locked) #gate{display:none}
   </div>
 </div>
 
+<div class="beta" role="note">Beta: <span>Dette er betaversjonen av QuizSpill. Kontoer, kamper og annen data kan bli slettet før lanseringen.</span></div>
 <nav><div class="wrap">
   <div class="brand"><svg width="32" height="32" viewBox="0 0 100 100" aria-hidden="true"><rect x="41" y="4" width="18" height="10" rx="4" fill="#CE93D8"/><rect x="46" y="10" width="8" height="10" fill="#CE93D8"/><circle cx="50" cy="58" r="36" fill="#CE93D8"/><circle cx="50" cy="58" r="25" fill="#121214"/><path d="M50 58V33a25 25 0 0 1 21.6 37.5z" fill="#FFCA28"/></svg>QuizSpill Voksen</div>
   <span class="tag">18+</span>
@@ -105,10 +108,10 @@ body:not(.locked) #gate{display:none}
 
 <footer class="band"><div class="wrap">
   <span>Utgitt av Vinterset AS</span>
-  <a href="mailto:quizspill@vinterset.no">quizspill@vinterset.no</a>
-  <a href="#">Personvernerklæring</a>
-  <a href="#">Vilkår for bruk</a>
-  <a href="#">Slett konto</a>
+  <a href="mailto:quizspill@vinterset.no?subject=%5BVoksen%5D%20">quizspill@vinterset.no</a>
+  <a href="/personvern/">Personvernerklæring</a>
+  <a href="/vilkar/">Vilkår for bruk</a>
+  <a href="/slett-konto/">Slett konto</a>
   <a href="/">QuizSpill Familie</a>
 </div></footer>
 
