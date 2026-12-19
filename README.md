@@ -8,4 +8,6 @@ Nettsiden for QuizSpill på [quizspill.no](https://quizspill.no), publisert med 
 
 Ved lansering i januar 2027: fjern `<meta name="robots">` i `index.html` (merket «FØR LANSERING»). Voksensiden skal beholde sin.
 
-Gjenstår: lenke til nettversjonen av spillet, butikklenker, personvern, vilkår og sletting av konto.
+Sidene for personvern (`/personvern/`, `/en/privacy/`), vilkår (`/vilkar/`, `/en/terms/`) og sletting av konto (`/slett-konto/`, `/en/delete-account/`) er laget fra tekstene i QuizSpill-repoet, `Claude/nettside/`. E-post til quizspill@vinterset.no merkes `[Familie]` eller `[Voksen]` i emnet, likt appen.
+
+Gjenstår: lenke til nettversjonen av spillet og butikklenker.
