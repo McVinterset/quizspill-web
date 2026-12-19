@@ -4,9 +4,7 @@ Nettsiden for QuizSpill på [quizspill.no](https://quizspill.no), publisert med 
 
 - `index.html`: hovedsiden, med fokus på familieutgaven.
 - `voksen/index.html`: egen side for voksenutgaven (18+), med aldersbekreftelse og `noindex`.
-- `spill/`: nettversjonen av QuizSpill Familie (quizspill.no/spill), bygget fra McVinterset/quizspill-familie.
-- `voksen/spill/`: nettversjonen av QuizSpill Voksen (quizspill.no/voksen/spill), bygget fra McTrygve/QuizSpill. Begge spillene er merket `noindex`.
-- `404.html`: sender en oppdatering av en side inne i spillet (for eksempel `/spill/forside`) tilbake til starten av spillet.
+- `404.html`: side for adresser som ikke finnes.
 - `CNAME`: domenet for GitHub Pages.
 
 Ved lansering i januar 2027: fjern `<meta name="robots">` i `index.html` (merket «FØR LANSERING»). Voksensiden skal beholde sin.
@@ -14,7 +12,9 @@ Ved lansering i januar 2027: fjern `<meta name="robots">` i `index.html` (merket
 Sidene for personvern (`/personvern/`, `/en/privacy/`), vilkår (`/vilkar/`, `/en/terms/`) og sletting av konto (`/slett-konto/`, `/en/delete-account/`) er laget fra tekstene i QuizSpill-repoet, `Claude/nettside/`. E-post til quizspill@vinterset.no merkes `[Familie]` eller `[Voksen]` i emnet, likt appen.
 
 
-## Oppdatere nettversjonen av spillet
+## Nettversjonen av spillet (avpublisert)
+
+19.12.2026 lå nettversjonen ute på `/spill` (Familie) og `/voksen/spill` (Voksen) og ble testet av produkteier. Den ble tatt ned samme dag etter ønske, inntil videre. For å slå den på igjen: tilbakestill commiten «Avpubliser nettversjonen av spillet» (den legger tilbake byggene, knappelenkene og omdirigeringen i `404.html`), eller bygg på nytt som under og pek knappene til `/spill/` og `/voksen/spill/`.
 
 Spillmappene er ferdigbygde filer. Bygg på nytt når appen er endret, fra rotmappen i apprepoet (der `.env.<utgave>.test` ligger):
 
